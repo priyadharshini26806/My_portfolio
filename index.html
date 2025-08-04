@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyadharshini - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="corner-leaves">
+        <div class="leaf top-left"></div>
+        <div class="leaf top-right"></div>
+        <div class="leaf bottom-left"></div>
+        <div class="leaf bottom-right"></div>
+        <div class="leaf small-top-left"></div>
+        <div class="leaf small-top-right"></div>
+        <div class="leaf small-bottom-left"></div>
+        <div class="leaf small-bottom-right"></div>
+    </div>
+    <div class="floating-leaves">
+        <span class="leaf-emoji">🌿</span>
+        <span class="leaf-emoji">🍃</span>
+        <span class="leaf-emoji">☘️</span>
+        <span class="leaf-emoji">🌱</span>
+        <span class="leaf-emoji">🍀</span>
+        <span class="leaf-emoji">🌿</span>
+        <span class="leaf-emoji">🍃</span>
+        <span class="leaf-emoji">☘️</span>
+        <span class="leaf-emoji">🌱</span>
+        <span class="leaf-emoji">🍀</span>
+    </div>
+    <div class="sun-container">
+        <div class="sun"></div>
+        <div class="sun-rays">
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+            <div class="sun-ray"></div>
+        </div>
+    </div>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#"><i class="fas fa-code"></i> Portfolio<span>Lab</span></a>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">
+                <i class="fas fa-home"></i> Home
+            </a></li>
+            <li><a href="#about">
+                <i class="fas fa-user"></i> About
+            </a></li>
+            <li><a href="#education">
+                <i class="fas fa-graduation-cap"></i> Education
+            </a></li>
+            <li><a href="#skills">
+                <i class="fas fa-laptop-code"></i> Skills
+            </a></li>
+            <li><a href="#services">
+                <i class="fas fa-cogs"></i> Services
+            </a></li>
+            <li><a href="#contact">
+                <i class="fas fa-paper-plane"></i> Contact
+            </a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+    
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content fade-in-up">
+                    <div class="intro-section">
+                        <div class="hero-badge">
+                            <span class="badge-dot"></span>
+                            <span>Available for Work</span>
+                        </div>
+                        <div class="name-block">
+                            <h4 class="greeting">Hello, I'm</h4>
+                            <h1 class="name">Priyadharshini Balakrishnan</h1>
+                            <div class="title-wrap">
+                                <h2 class="title">Web Developer</h2>
+                                <span class="location">Based in India</span>
+                            </div>
+                        </div>
+                        <div class="specialty">
+                            <span class="prefix">I specialize in</span>
+                            <span id="typed" class="typed"></span>
+                        </div>
+                        <p class="bio">Building innovative digital solutions through clean, efficient code. Passionate about creating seamless user experiences and scalable applications.</p>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="cta-primary">
+                            <i class="fas fa-code"></i>
+                            <span>View Projects</span>
+                        </button>
+                        <button class="cta-secondary">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Contact Me</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in-up">
+                    <div class="visual-container">
+                        <div class="image-wrapper">
+                            <img src="assets/profile.jpg" alt="Priya" class="hero-image">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="card-wrapper">
+                            <div class="experience-card">
+                                <i class="fas fa-code card-icon"></i>
+                                <div>
+                                    <span class="card-title">1+ Years</span>
+                                    <span class="card-subtitle">Experience</span>
+                                </div>
+                            </div>
+                            <div class="projects-card">
+                                <i class="fas fa-rocket card-icon"></i>
+                                <div>
+                                    <span class="card-title">5+</span>
+                                    <span class="card-subtitle">Projects</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="section-header fade-in-up">
+                    <h2>About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-image fade-in-up">
+                        <div class="image-frame">
+                            <img src="proff.jpg" alt="Priyadharshini Working">
+                            <div class="frame-border"></div>
+                        </div>
+                        <div class="experience-numbers">
+                            <div class="exp-item">
+                                <span class="exp-number">1+</span>
+                                <span class="exp-label">Years of Experience</span>
+                            </div>
+                            <div class="exp-item">
+                                <span class="exp-number">5+</span>
+                                <span class="exp-label">Projects Completed</span>
+                            </div>
+                            <div class="exp-item">
+                                <span class="exp-number">5+</</span>
+                                <span class="exp-label">Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text fade-in-up">
+                        <div class="about-bio">
+                            <h3>Full Stack Developer & UI/UX Enthusiast</h3>
+                            <p>Hi there! I'm a passionate Full Stack Developer , with a keen interest in creating seamless digital experiences. My journey in tech started with curiosity and has evolved into a professional career building innovative solutions.</p>
+                            <p>I specialize in both front-end and back-end development, with a particular focus on creating scalable and maintainable applications. My approach combines clean code practices with user-centered design principles.</p>
+                        </div>
+                        
+                        <div class="key-skills">
+                            <h4>Core Competencies</h4>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <i class="fas fa-laptop-code"></i>
+                                    <span>Full Stack Development</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>Responsive Design</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-database"></i>
+                                    <span>Database Design</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-cloud"></i>
+                                    <span>Cloud Services</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                       
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="section-header fade-in-up">
+                <h2>Education & Certifications</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="education-container">
+                <div class="timeline">
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>B.Tech Computer Science & Business Systems</h3>
+                                <span class="timeline-year">2023 - 2027</span>
+                            </div>
+                            <h4>Panimalar Engineering College</h4>
+                            <p>Focused on bridging computer science and business systems, with skills in software engineering, emerging technologies, and business-centric problem solving.</p>                            <ul class="achievement-list">
+                                <li><i class="fas fa-award"></i> CGPA: 8.907/10</li>
+                                
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Secondary Schooling</h3>
+                                <span class="timeline-year">2020 - 2023</span>
+                            </div>
+                            <h4>Everwin Matriculation Higher Secondary School</h4>
+                            <p>To learn and grow in the field of technology by combining my academic knowledge from school and college with real-world applications, aiming to solve business and tech problems effectively.</p>                            <ul class="achievement-list">
+                                <li><i class="fas fa-award"></i> Percentage: 83%</li>
+
+                            </ul>
+                        </div>
+                    </div>
+
+                    
+
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Oracle Certified Professional</h3>
+                                <span class="timeline-year">2024</span>
+                            </div>
+                            <h4>Amazon Web Services</h4>
+                            <p>Oracle Cloud Infrastructure 2024 Generative AI Certified Professional</p>
+                            <div class="certification-badge">
+                                <i class="fab fa-oracle"></i>
+                                <span>Oracle Certified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-header fade-in-up">
+                <h2>Professional Skills</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="skills-container">
+                <div class="skills-grid">
+                    <div class="skill-category fade-in-up">
+                        <h3><i class="fas fa-code"></i> Frontend Development</h3>
+                        <div class="skill-bars">
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>HTML/CSS</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-line"><span data-percent="95"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-line"><span data-percent="90"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>React</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-line"><span data-percent="85"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in-up">
+                        <h3><i class="fas fa-server"></i> Backend Development</h3>
+                        <div class="skill-bars">
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Node.js</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="progress-line"><span data-percent="88"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-line"><span data-percent="85"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>SQL</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="progress-line"><span data-percent="92"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in-up">
+                        <h3><i class="fas fa-tools"></i> Tools & Technologies</h3>
+                        <div class="tech-chips">
+                            <span class="tech-chip">Git</span>
+                            <span class="tech-chip">Docker</span>
+                            <span class="tech-chip">AWS</span>
+                            <span class="tech-chip">MongoDB</span>
+                            <span class="tech-chip">Redux</span>
+                            <span class="tech-chip">TypeScript</span>
+                            <span class="tech-chip">REST APIs</span>
+                            <span class="tech-chip">GraphQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in-up">
+                        <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                        <div class="soft-skills">
+                            <div class="soft-skill">
+                                <div class="skill-circle" data-percent="90">
+                                    <div class="circle-progress"></div>
+                                    <span>90%</span>
+                                </div>
+                                <h4>Problem Solving</h4>
+                            </div>
+                            <div class="soft-skill">
+                                <div class="skill-circle" data-percent="85">
+                                    <div class="circle-progress"></div>
+                                    <span>85%</span>
+                                </div>
+                                <h4>Communication</h4>
+                            </div>
+                            <div class="soft-skill">
+                                <div class="skill-circle" data-percent="95">
+                                    <div class="circle-progress"></div>
+                                    <span>95%</span>
+                                </div>
+                                <h4>Team Work</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-header fade-in-up">
+                <h2>What I Do</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive and performant web applications</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i>Frontend Development</li>
+                        <li><i class="fas fa-check"></i>Backend Integration</li>
+                        <li><i class="fas fa-check"></i>API Development</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>App Development</h3>
+                    <p>Creating cross-platform mobile applications</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i>React Native</li>
+                        <li><i class="fas fa-check"></i>Native Android</li>
+                        <li><i class="fas fa-check"></i>Progressive Web Apps</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Backend Solutions</h3>
+                    <p>Developing robust server-side applications</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i>Database Design</li>
+                        <li><i class="fas fa-check"></i>API Architecture</li>
+                        <li><i class="fas fa-check"></i>Cloud Integration</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+    <div class="section-header fade-in-up">
+        <h2>Let's Connect</h2>
+        <div class="header-line"></div>
+        <p class="section-description">Feel free to reach out for collaborations or just a friendly hello</p>
+    </div>
+
+    <div class="contact-wrapper">
+        <div class="contact-info fade-in-up">
+            <div class="contact-card">
+                <div class="card-icon">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Email</h3>
+                    <p>priyadharshini26806@gmail.com</p>
+                    <a href="mailto:priyadharshini26806@gmail.com" class="contact-link">
+                        Send Message <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="card-icon">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Phone</h3>
+                    <p>+91 9043400716</p>
+                    <a href="tel:+919043400716" class="contact-link">
+                        Call Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="card-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Location</h3>
+                    <p>Chennai, Tamil Nadu</p>
+                    <a href="#" class="contact-link">
+                        View Map <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>Portfolio<span style="color: var(--accent)">Lab</span></span>
+                </div>
+                <p class="footer-about">
+                    Crafting exceptional digital experiences through innovative code and design. 
+                    Let's collaborate and bring your ideas to life.
+                </p>
+                <div class="footer-social">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="#skills"><i class="fas fa-chevron-right"></i> Skills</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> App Development</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> UI/UX Design</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Cloud Solutions</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> API Integration</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>priyadharshini26806@gmail.com</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+91 9043400716</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Chennai, Tamil Nadu, India</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; <span id="current-year"></span> All rights reserved.
+            </div>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Update year in copyright -->
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+
+    <script src="falling-stars.js"></script>
+    <script src="bubble-overlay.js"></script>
+    <script src="bubbles.js"></script>
+    <script src="background.js"></script>
+    <script src="particles.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        // Initialize typed.js after DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            const typed = new Typed('#typed', {
+                strings: [
+                    'Web Applications',
+                    'Mobile Solutions',
+                    'Clean Architecture',
+                    'User Experiences'
+                ],
+                typeSpeed: 50,
+                backSpeed: 30,
+                loop: true,
+                smartBackspace: true,
+                showCursor: true,
+                cursorChar: '|'
+            });
+
+            // Fix navigation and scroll
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const sections = document.querySelectorAll('section');
+
+            // Update active link on scroll
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (window.pageYOffset >= sectionTop - 100) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').substring(1) === current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // Smooth scroll
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    targetSection.scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+
+            // Fix mobile menu
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinksContainer = document.querySelector('.nav-links');
+            
+            mobileMenu?.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+                navLinksContainer?.classList.toggle('active');
+            });
+
+            // Close mobile menu on link click
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu?.classList.remove('active');
+                    navLinksContainer?.classList.remove('active');
+                });
+            });
+
+            // Form handling
+            const contactForm = document.getElementById('contactForm');
+            const formInputs = document.querySelectorAll('.form-group input, .form-group textarea');
+
+            // Add active class to form labels when input has value
+            formInputs.forEach(input => {
+                input.addEventListener('input', function() {
+                    if (this.value) {
+                        this.classList.add('has-value');
+                    } else {
+                        this.classList.remove('has-value');
+                    }
+                });
+            });
+
+            // Form submission
+            contactForm?.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    subject: document.getElementById('subject').value,
+                    message: document.getElementById('message').value
+                };
+
+                // You would typically send this data to your backend
+                console.log('Form submitted:', formData);
+                
+                // Show success message
+                const submitBtn = contactForm.querySelector('.submit-btn');
+                const originalText = submitBtn.innerHTML;
+                
+                submitBtn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+                submitBtn.style.background = 'var(--accent)';
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.style.background = 'var(--gradient)';
+                    contactForm.reset();
+                }, 3000);
+            });
+
+            // Theme toggle functionality
+            const themeToggle = document.querySelector('.theme-toggle');
+            const htmlElement = document.documentElement;
+            
+            // Check for saved theme preference
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                htmlElement.setAttribute('data-theme', savedTheme);
+                updateThemeIcon(savedTheme);
+            }
+
+            themeToggle.addEventListener('click', () => {
+                const currentTheme = htmlElement.getAttribute('data-theme');
+                const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+                
+                htmlElement.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+                updateThemeIcon(newTheme);
+            });
+
+            function updateThemeIcon(theme) {
+                const icon = themeToggle.querySelector('i');
+                if (theme === 'light') {
+                    icon.className = 'fas fa-moon';
+                } else {
+                    icon.className = 'fas fa-sun';
+                }
+            }
+        });
+
+        // Scroll animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+    <script src="nebula.js"></script>
+</body>
+</html>
